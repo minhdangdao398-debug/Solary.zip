@@ -9,3 +9,6 @@ ENGLISH: This repository is strictly intended for personal archiving, educationa
 DO NOT EXECUTE: The files contained in this repository are unverified pre-compiled binaries and may contain malicious code or cause system harm.
 ISOLATED ENVIRONMENT ONLY: Never download or run these files on a host machine or production environment. Analysis must strictly be conducted inside an isolated Virtual Machine (VM) or Sandbox with network access disabled.
 DISCLAIMER: The repository owner assumes no responsibility or liability for any damage, data loss, or security incidents resulting from the unauthorized download or execution of these files.
+name file:Solary.zip
+password:Malware
+extract:WinRAR,7zip
