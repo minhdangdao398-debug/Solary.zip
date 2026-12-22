@@ -1,15 +1,40 @@
-⚠️ CẢNH BÁO BẢO MẬT / SECURITY WARNING
-TIẾNG VIỆT: Kho lưu trữ này chỉ được tạo ra với mục đích lưu trữ cá nhân, học tập và nghiên cứu kỹ thuật.
+Solary ☀️
 
-KHÔNG THỰC THI: Các tệp tin đính kèm trong kho lưu trữ này là tệp biên dịch sẵn (binary) chưa được xác minh mã nguồn và có thể chứa mã độc hoặc hành vi gây hại cho hệ thống.
-MÔI TRƯỜNG CÔ LẬP: Tuyệt đối không tải về và chạy trực tiếp trên máy tính cá nhân hoặc hệ thống đang hoạt động. Mọi thao tác phân tích chỉ được phép thực hiện trong môi trường máy ảo (Virtual Machine / Sandbox) đã ngắt kết nối mạng hoàn toàn.
-MIỄN TRỪ TRÁCH NHIỆM: Chủ sở hữu kho lưu trữ không chịu bất kỳ trách nhiệm nào đối với các thiệt hại, mất mát dữ liệu hoặc sự cố bảo mật phát sinh do việc tự ý tải xuống và sử dụng các tệp tin này.
-ENGLISH: This repository is strictly intended for personal archiving, educational, and technical research purposes only.
+A harmless GDI visual-effect program inspired by Solaris.exe.
+Một chương trình hiệu ứng hình ảnh GDI an toàn, lấy cảm hứng từ Solaris.exe.
 
-DO NOT EXECUTE: The files contained in this repository are unverified pre-compiled binaries and may contain malicious code or cause system harm.
-ISOLATED ENVIRONMENT ONLY: Never download or run these files on a host machine or production environment. Analysis must strictly be conducted inside an isolated Virtual Machine (VM) or Sandbox with network access disabled.
-DISCLAIMER: The repository owner assumes no responsibility or liability for any damage, data loss, or security incidents resulting from the unauthorized download or execution of these files.
+ English
 
-name file:Solary.zip
-password:Malware
-extract:WinRAR,7zip
+
+📖 Overview
+
+Solary is a harmless visual-effect showcase inspired by the classic Solaris.exe malware aesthetic. It is created purely for entertainment, educational, and visual demonstration purposes.
+
+⚠️ Safety & Behavior
+
+• Non-Destructive: Does NOT overwrite or damage the Master Boot Record (MBR).
+• No Data Loss: Does not delete, encrypt, or modify personal files.
+• Simulated BSOD: Triggers a Blue Screen of Death (BSOD) at the end of the visual sequence.
+• Safe Reboot: After the BSOD, Windows will restart and boot back into the desktop normally without any system damage.
+
+🖥️ Disclaimer
+
+Even though this program is safe and non-destructive, please save your open work before running it because the simulated BSOD will force a system restart. Running it inside a Virtual Machine (VM) is always recommended for testing.
+
+Tiếng Việt
+
+
+📖 Giới thiệu
+
+Solary là một chương trình trình diễn hiệu ứng hình ảnh (GDI) an toàn, được lấy cảm hứng từ Solaris.exe. Dự án được tạo ra nhằm mục đích giải trí, trải nghiệm hiệu ứng và học tập.
+
+⚠️ Mức độ an toàn & Cơ chế hoạt động
+
+• Không phá hoại: Hoàn toàn KHÔNG ghi đè hay làm hỏng MBR (Master Boot Record).
+• An toàn dữ liệu: Không xóa, mã hóa hay chỉnh sửa tệp cá nhân trên máy.
+• Màn hình xanh (BSOD): Chương trình sẽ kích hoạt màn hình xanh ở giai đoạn cuối của hiệu ứng.
+• Khởi động lại bình thường: Sau khi bị màn hình xanh, máy tính vẫn khởi động (boot) lại vào Windows hoàn toàn bình thường và không để lại lỗi hệ thống.
+
+🖥️ Lưu ý trước khi chạy
+
+Dù chương trình không phá hủy hệ thống, bạn vẫn nên lưu lại toàn bộ công việc đang mở trước khi chạy vì màn hình xanh sẽ khiến máy khởi động lại. Khuyến khích chạy thử nghiệm trên máy ảo (VM) để có trải nghiệm tốt nhất.
